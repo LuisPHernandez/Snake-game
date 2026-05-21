@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  margin: 0.5rem;
+  color: #d8c8a0;
+}
+
+.score {
+  font-size: 1.3rem;
+  margin: 1rem;
+}
+
+.board {
+  display: grid;
+  width: 500px;
+  height: 500px;
+  background: #1f2937;
+  border: 4px solid #374151;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cell {
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  position: relative;
+}
+
+.snake {
+  width: 85%;
+  height: 85%;
+  margin: 7.5%;
+  background: #22c55e;
+  border-radius: 6px;
+  animation: snakeMove 0.12s ease;
+}
+
+@keyframes snakeMove {
+  from {
+    transform: scale(0.75);
+    opacity: 0.6;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.food {
+  width: 70%;
+  height: 70%;
+  background: white;
+  border-radius: 50%;
+  margin: 15%;
+}
+
+.game-over {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.game-over h2 {
+  margin-top: 0;
+  color: #f87171;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.instructions {
+  margin-top: 1rem;
+  color: #d1d5db;
+}
+
+.start-screen {
+  background: #1f2937;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.start-screen h1 {
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.start-screen p {
+  color: #d1d5db;
+  margin: 0.5rem 0;
+}
+
+.start-screen button {
+  margin-top: 1.5rem;
+}
